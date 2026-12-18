@@ -8,8 +8,7 @@
       "namespace": "android_app",
       "package_name": "io.github.kobaaiapps.musubi",
       "sha256_cert_fingerprints": [
-        "4F:00:7F:92:46:DD:EE:92:C8:EC:54:DF:16:97:A9:81:12:91:CA:A9:00:B4:24:61:14:30:09:E2:A8:A5:ED:BD",
-        "E1:9C:12:04:0A:40:BB:01:F7:23:C7:F6:D5:23:30:CF:B1:38:1C:3A:F4:97:0C:95:4A:8C:5B:CD:FA:E6:FF:0B"
+        "4F:00:7F:92:46:DD:EE:92:C8:EC:54:DF:16:97:A9:81:12:91:CA:A9:00:B4:24:61:14:30:09:E2:A8:A5:ED:BD"
       ]
     }
   }
