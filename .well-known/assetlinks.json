@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.use_as_origin"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kobaaiapps.musubi",
+      "sha256_cert_fingerprints": ["E1:9C:12:04:0A:40:BB:01:F7:23:C7:F6:D5:23:30:CF:B1:38:1C:3A:F4:97:0C:95:4A:8C:5B:CD:FA:E6:FF:0B"]
+    }
+  }
+]
